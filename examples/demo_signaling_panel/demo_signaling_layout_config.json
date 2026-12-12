@@ -1,0 +1,271 @@
+{
+  "fig_id": "demo_signaling",
+  "canvas": {
+    "width_pt": 520.0,
+    "height_pt": 290.0,
+    "bg": "#FFFFFF"
+  },
+  "workbench_meta": {
+    "layer_labels": {
+      "layer_01_bg_stroma": "01 背景微环境底色层",
+      "layer_02_vessel_hev": "02 血管通道层",
+      "layer_03_anatomy_icons": "03 分区标识层",
+      "layer_04_tls_tumour_bg": "04 组织微区底色层",
+      "layer_05_cells": "05 前景细胞层",
+      "layer_06_arrows": "06 证据编码箭头层",
+      "layer_07_labels": "07 文字标注层"
+    },
+    "qa_rules": {
+      "publication_preset": "nature_double_column",
+      "min_font_pt": 5.9,
+      "require_evidence_style": true,
+      "require_arrow_endpoints": true,
+      "lock_master_footprint": true,
+      "expected_stroke_pt": 1.65
+    }
+  },
+  "cells": [
+    {
+      "id": "sentinel_01",
+      "stem": "demo_sentinel_cell",
+      "cx": 115.0,
+      "cy": 152.0,
+      "target_w": 30.0,
+      "rotate_deg": 0.0,
+      "flip_x": false,
+      "layer": "layer_05_cells"
+    },
+    {
+      "id": "sentinel_02",
+      "stem": "demo_sentinel_cell",
+      "cx": 148.0,
+      "cy": 205.0,
+      "target_w": 28.0,
+      "rotate_deg": -12.0,
+      "flip_x": true,
+      "layer": "layer_05_cells"
+    },
+    {
+      "id": "effector_01",
+      "stem": "demo_effector_cell",
+      "cx": 265.0,
+      "cy": 135.0,
+      "target_w": 15.0,
+      "rotate_deg": 0.0,
+      "flip_x": false,
+      "layer": "layer_05_cells"
+    },
+    {
+      "id": "effector_02",
+      "stem": "demo_effector_cell",
+      "cx": 288.0,
+      "cy": 168.0,
+      "target_w": 15.0,
+      "rotate_deg": 18.0,
+      "flip_x": false,
+      "layer": "layer_05_cells"
+    },
+    {
+      "id": "effector_03",
+      "stem": "demo_effector_cell",
+      "cx": 258.0,
+      "cy": 195.0,
+      "target_w": 14.5,
+      "rotate_deg": -8.0,
+      "flip_x": false,
+      "layer": "layer_05_cells"
+    },
+    {
+      "id": "target_01",
+      "stem": "demo_target_cell",
+      "cx": 412.0,
+      "cy": 144.0,
+      "target_w": 26.0,
+      "rotate_deg": 5.0,
+      "flip_x": false,
+      "layer": "layer_05_cells"
+    },
+    {
+      "id": "target_02",
+      "stem": "demo_target_cell",
+      "cx": 442.0,
+      "cy": 176.0,
+      "target_w": 26.0,
+      "rotate_deg": -10.0,
+      "flip_x": true,
+      "layer": "layer_05_cells"
+    },
+    {
+      "id": "target_03",
+      "stem": "demo_target_cell",
+      "cx": 405.0,
+      "cy": 198.0,
+      "target_w": 25.0,
+      "rotate_deg": 14.0,
+      "flip_x": false,
+      "layer": "layer_05_cells"
+    }
+  ],
+  "added_cells": [],
+  "deleted_cells": [],
+  "arrows": [
+    {
+      "id": "arr_priming",
+      "pts": [
+        [
+          142.0,
+          146.0
+        ],
+        [
+          194.0,
+          128.0
+        ],
+        [
+          244.0,
+          136.0
+        ]
+      ],
+      "color": "#0F766E",
+      "stroke_width": 1.1,
+      "dashed": false,
+      "evidence": "established"
+    },
+    {
+      "id": "arr_cytotoxic",
+      "pts": [
+        [
+          306.0,
+          152.0
+        ],
+        [
+          346.0,
+          138.0
+        ],
+        [
+          386.0,
+          148.0
+        ]
+      ],
+      "color": "#4338CA",
+      "stroke_width": 1.1,
+      "dashed": false,
+      "evidence": "established"
+    },
+    {
+      "id": "arr_feedback",
+      "pts": [
+        [
+          388.0,
+          206.0
+        ],
+        [
+          278.0,
+          236.0
+        ],
+        [
+          174.0,
+          212.0
+        ]
+      ],
+      "color": "#C2410C",
+      "stroke_width": 1.0,
+      "dashed": true,
+      "evidence": "proposed"
+    }
+  ],
+  "labels": {
+    "panel_title": {
+      "x": 18.0,
+      "y": 24.0,
+      "anchor": "start",
+      "preset": "title",
+      "lines": [
+        "a  Paracrine immune signaling demo (BioFig Studio sample)"
+      ]
+    },
+    "zone_left": {
+      "x": 102.0,
+      "y": 72.0,
+      "anchor": "middle",
+      "preset": "section",
+      "lines": [
+        "Antigen-sensing niche"
+      ]
+    },
+    "zone_mid": {
+      "x": 272.0,
+      "y": 72.0,
+      "anchor": "middle",
+      "preset": "section",
+      "lines": [
+        "Effector activation"
+      ]
+    },
+    "zone_right": {
+      "x": 422.0,
+      "y": 72.0,
+      "anchor": "middle",
+      "preset": "section",
+      "lines": [
+        "Target tissue compartment"
+      ]
+    },
+    "lbl_sentinel": {
+      "x": 115.0,
+      "y": 118.0,
+      "anchor": "middle",
+      "preset": "body",
+      "lines": [
+        "Sentinel phagocyte"
+      ]
+    },
+    "lbl_effector": {
+      "x": 272.0,
+      "y": 106.0,
+      "anchor": "middle",
+      "preset": "body",
+      "lines": [
+        "Effector lymphocyte"
+      ]
+    },
+    "lbl_target": {
+      "x": 422.0,
+      "y": 110.0,
+      "anchor": "middle",
+      "preset": "body",
+      "lines": [
+        "Target cell cluster"
+      ]
+    },
+    "lbl_arr_priming": {
+      "x": 194.0,
+      "y": 118.0,
+      "anchor": "middle",
+      "preset": "annotation",
+      "lines": [
+        "Cytokine priming",
+        "(established)"
+      ]
+    },
+    "lbl_arr_effector": {
+      "x": 346.0,
+      "y": 126.0,
+      "anchor": "middle",
+      "preset": "annotation",
+      "lines": [
+        "Effector engagement"
+      ]
+    },
+    "lbl_arr_feedback": {
+      "x": 280.0,
+      "y": 248.0,
+      "anchor": "middle",
+      "preset": "annotation",
+      "lines": [
+        "Stress-induced feedback (proposed)"
+      ]
+    }
+  },
+  "custom_labels": [],
+  "annotations": []
+}

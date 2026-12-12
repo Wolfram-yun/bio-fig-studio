@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>__TITLE__</title>
+<style>
+__INLINE_CSS__
+</style>
+</head>
+<body>
+<!-- Inline SVG icon sprite (zero external deps, works in file:/// and offline HTML) -->
+<svg class="svg-sprite" aria-hidden="true" focusable="false">
+  <symbol id="ic-back" viewBox="0 0 24 24"><path d="M19 12H5"/><path d="M12 19l-7-7 7-7"/></symbol>
+  <symbol id="ic-switch" viewBox="0 0 24 24"><rect x="3" y="4" width="13" height="10" rx="2"/><path d="M8 18h11a2 2 0 0 0 2-2V9"/></symbol>
+  <symbol id="ic-cells" viewBox="0 0 24 24"><path d="M12 3.5c-3.1 0-5.1 2-5.7 4.4-1.9.8-2.6 3.1-1.7 5 .7 1.4 2.1 2.2 3.6 2.4.6 2.3 2.5 4.2 5.1 4.2 3 0 5.3-2.1 5.5-5 1.5-1.1 2-3.2 1-5-.8-1.4-2.3-2.1-3.8-2.2-.4-2.3-1.9-3.8-4-3.8Z"/><circle cx="12.2" cy="12" r="2.6"/></symbol>
+  <symbol id="ic-select" viewBox="0 0 24 24"><path d="M5 3l14 8-6.5 1.8L10 19.5 5 3Z"/></symbol>
+  <symbol id="ic-pan" viewBox="0 0 24 24"><path d="M18 11V6a1.5 1.5 0 0 0-3 0v4"/><path d="M15 10V4.5a1.5 1.5 0 0 0-3 0V10"/><path d="M12 10V5.5a1.5 1.5 0 0 0-3 0V12"/><path d="M9 12.5 7.4 11a1.5 1.5 0 0 0-2.1 2.1l4.4 5.7A5 5 0 0 0 13.7 21h1.1a5 5 0 0 0 5-5v-5a1.5 1.5 0 0 0-1.8-1.5"/></symbol>
+  <symbol id="ic-ruler" viewBox="0 0 24 24"><path d="M3 15.5 15.5 3 21 8.5 8.5 21 3 15.5Z"/><path d="M12.5 6l2 2"/><path d="M9.5 9l1.5 1.5"/><path d="M6.5 12l2 2"/></symbol>
+  <symbol id="ic-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 1 1 13 0c0 5.4-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.2"/></symbol>
+  <symbol id="ic-undo" viewBox="0 0 24 24"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></symbol>
+  <symbol id="ic-redo" viewBox="0 0 24 24"><path d="M15 14l5-5-5-5"/><path d="M20 9H9.5a5.5 5.5 0 0 0 0 11H13"/></symbol>
+  <symbol id="ic-fit" viewBox="0 0 24 24"><path d="M4 9V4h5"/><path d="M20 9V4h-5"/><path d="M4 15v5h5"/><path d="M20 15v5h-5"/></symbol>
+  <symbol id="ic-compare" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M12 4v16"/></symbol>
+  <symbol id="ic-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M3 15h18"/><path d="M9 3v18"/><path d="M15 3v18"/></symbol>
+  <symbol id="ic-handles" viewBox="0 0 24 24"><path d="M5 17c3-7 11-7 14-10"/><circle cx="5" cy="17" r="2.2"/><circle cx="19" cy="7" r="2.2"/><circle cx="12" cy="10" r="2"/></symbol>
+  <symbol id="ic-save" viewBox="0 0 24 24"><path d="M5 3h11l5 5v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z"/><path d="M7 3v5h8V3"/><rect x="7" y="13" width="10" height="8" rx="1"/></symbol>
+  <symbol id="ic-handoff" viewBox="0 0 24 24"><path d="M21 3 10 14"/><path d="M21 3l-7 18-4-7-7-4 18-7Z"/></symbol>
+  <symbol id="ic-rebuild" viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2.3 5.6"/><path d="M20 4v7h-7"/></symbol>
+  <symbol id="ic-history" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+  <symbol id="ic-more" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.6" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.6" fill="currentColor" stroke="none"/><circle cx="19" cy="12" r="1.6" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="ic-panel-right" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M15 4v16"/></symbol>
+  <symbol id="ic-arrow" viewBox="0 0 24 24"><path d="M5 19 19 5"/><path d="M11 5h8v8"/></symbol>
+  <symbol id="ic-text" viewBox="0 0 24 24"><path d="M4 6V4h16v2"/><path d="M12 4v16"/><path d="M9 20h6"/></symbol>
+  <symbol id="ic-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="ic-star" viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.2 1 5.9L12 17l-5.2 2.8 1-5.9-4.3-4.2 5.9-.9L12 3.5Z"/></symbol>
+</svg>
+
+<div class="app-shell">
+  <!-- Clean grouped topbar (icon-first + hover tooltips) -->
+  <header class="topbar">
+    <div class="tb-group">
+      <button id="btnBackHub" class="btn icon-only hidden tip-left" type="button" aria-label="返回总台" data-tip="返回 BioFig Studio 项目总台">
+        <svg class="ic"><use href="#ic-back"></use></svg>
+      </button>
+      <div id="projectSwitcherWrap" class="dropdown-wrap hidden">
+        <button id="btnProjectSwitch" class="btn icon-only tip-left" type="button" aria-label="切换机制图" data-tip="切换机制图或打开本地 SVG">
+          <svg class="ic"><use href="#ic-switch"></use></svg>
+        </button>
+        <div id="projectSwitchDropdown" class="dropdown-menu" style="left:0; right:auto; min-width:248px;">
+          <div id="projectSwitchList" style="display:flex; flex-direction:column; gap:2px;"></div>
+          <div class="dropdown-sep"></div>
+          <button id="btnSwitchOpenAnySvg" class="dropdown-item" type="button"><span>+ 打开任意本地 SVG...</span><span class="mono">.svg</span></button>
+          <button id="btnSwitchOpenGallery" class="dropdown-item" type="button"><span>查看细胞母版图鉴</span><span class="mono">库</span></button>
+        </div>
+      </div>
+      <button id="btnToggleLeft" class="btn icon-only tip-left" type="button" aria-label="细胞库与图元" data-tip="展开/收起左侧细胞母版库与图元">
+        <svg class="ic"><use href="#ic-cells"></use></svg>
+      </button>
+    </div>
+
+    <div class="brand-group">
+      <span id="brandTitle" class="brand-title">__TITLE__</span>
+      <span id="modeBadge" class="mode-badge offline">离线</span>
+      <span id="fileChip" class="file-chip" data-tip="当前固定保存目标"><span id="dirtyDot" class="dirty-dot clean"></span><span id="fileChipName">未绑定</span></span>
+    </div>
+
+    <!-- Agent Sync Status Indicator -->
+    <div id="syncStatusWrap" class="dropdown-wrap hidden">
+      <button id="btnSyncStatus" class="btn sm sync-pill" type="button" aria-label="Agent 同步状态" data-tip="查看与 Agent 的交接状态、回执与修订版本">
+        <span id="syncDot" class="sync-dot synced"></span>
+        <span id="syncStatusLabel">已同步</span>
+      </button>
+      <div id="syncDropdown" class="dropdown-menu sync-popover" style="left:0; right:auto;">
+        <div class="sync-pop-head">
+          <span>Agent 协同状态</span>
+          <span id="syncRevVal" class="mono">-</span>
+        </div>
+        <div class="sync-pop-grid">
+          <span class="sync-k">最近交接</span><span id="syncSavedAtVal" class="sync-v">尚未交接</span>
+          <span class="sync-k">待办批注</span><span id="syncAnnotStatVal" class="sync-v">0 条</span>
+          <span class="sync-k">Agent 回执</span><span id="syncReplyStatVal" class="sync-v">暂无</span>
+        </div>
+        <div class="dropdown-sep"></div>
+        <button id="btnSyncHandoffNow" class="dropdown-item" type="button"><span>保存并交接给 Agent</span><span class="mono">Ctrl+Shift+H</span></button>
+        <button id="btnSyncCopyCmd" class="dropdown-item" type="button"><span>复制 Agent 读取指令</span><span class="mono">CLI</span></button>
+        <button id="btnSyncCheckReply" class="dropdown-item" type="button"><span>立即刷新 Agent 回执</span><span class="mono">刷新</span></button>
+      </div>
+    </div>
+
+    <span class="sep"></span>
+
+    <!-- Canvas Tools (icon-only + hover tooltip with shortcut) -->
+    <div class="seg-group" role="group" aria-label="画布交互工具">
+      <button id="toolSelect" class="btn icon-only active" type="button" aria-label="选择工具" data-tip="选择 / 框选 · V">
+        <svg class="ic"><use href="#ic-select"></use></svg>
+      </button>
+      <button id="toolPan" class="btn icon-only" type="button" aria-label="平移画布" data-tip="平移画布 · H / 按住 Space">
+        <svg class="ic"><use href="#ic-pan"></use></svg>
+      </button>
+      <button id="toolRuler" class="btn icon-only" type="button" aria-label="标尺测距" data-tip="标尺测距 · M">
+        <svg class="ic"><use href="#ic-ruler"></use></svg>
+      </button>
+      <button id="toolAnnot" class="btn icon-only" type="button" aria-label="批注图钉" data-tip="点击画布插批注图钉 · N">
+        <svg class="ic"><use href="#ic-pin"></use></svg>
+      </button>
+    </div>
+
+    <div class="tb-group">
+      <button id="btnUndo" class="btn icon-only" type="button" aria-label="撤销" data-tip="撤销 · Ctrl+Z">
+        <svg class="ic"><use href="#ic-undo"></use></svg>
+      </button>
+      <button id="btnRedo" class="btn icon-only" type="button" aria-label="重做" data-tip="重做 · Ctrl+Y">
+        <svg class="ic"><use href="#ic-redo"></use></svg>
+      </button>
+    </div>
+
+    <span class="sep"></span>
+
+    <div class="tb-group">
+      <button id="btnZoomFit" class="btn icon-only" type="button" aria-label="适配窗口" data-tip="缩放适配窗口 · 0 / F">
+        <svg class="ic"><use href="#ic-fit"></use></svg>
+      </button>
+      <input id="zoomRange" class="zoom-slider" type="range" min="40" max="400" value="100" aria-label="缩放比例">
+      <span id="zoomLabel" class="mono zoom-label" data-tip="当前缩放比例（点击适配窗口）">100%</span>
+      <button id="btnCompareMode" class="btn icon-only" type="button" aria-label="前后对比" data-tip="前后对比：当前 / 原版 / 残影 · \">
+        <svg class="ic"><use href="#ic-compare"></use></svg>
+      </button>
+      <button id="btnTopGrid" class="btn icon-only" type="button" aria-label="坐标网格" data-tip="显示/隐藏 50pt 坐标网格 · G">
+        <svg class="ic"><use href="#ic-grid"></use></svg>
+      </button>
+      <button id="btnTopHandles" class="btn icon-only" type="button" aria-label="全局控制手柄" data-tip="常驻显示全部箭头与血管手柄（按住 Alt 临时透视）">
+        <svg class="ic"><use href="#ic-handles"></use></svg>
+      </button>
+      <button id="btnTopVesselHandles" class="btn sm hidden" type="button" aria-hidden="true" style="display:none !important;">血管手柄</button>
+    </div>
+
+    <div class="spacer"></div>
+
+    <!-- Primary Actions (keep clear text on high-impact Save / Rebuild) -->
+    <div class="tb-group">
+      <button id="btnSave" class="btn primary" type="button" aria-label="保存" data-tip="覆盖保存到当前工作文件（不打扰 Agent）· Ctrl+S">
+        <svg class="ic"><use href="#ic-save"></use></svg>
+        <span>保存</span>
+      </button>
+      <button id="btnHandoff" class="btn icon-only hidden" type="button" aria-label="保存并交接给 Agent" data-tip="保存并写入 Agent 交接单（复制读取指令）· Ctrl+Shift+H">
+        <svg class="ic"><use href="#ic-handoff"></use></svg>
+      </button>
+      <button id="btnRebuild" class="btn success hidden" type="button" aria-label="保存并重渲染" data-tip="覆盖保存 + 运行重渲染脚本热刷新画布并更新交接单">
+        <svg class="ic"><use href="#ic-rebuild"></use></svg>
+        <span id="btnRebuildLabel">重渲染</span>
+      </button>
+    </div>
+
+    <!-- Secondary Menus & Right Panel Toggle -->
+    <div class="tb-group">
+      <div class="dropdown-wrap">
+        <button id="btnVersionsMenu" class="btn icon-only tip-right" type="button" aria-label="版本与回滚" data-tip="导入 JSON 或切换历史快照 / 重渲染回滚">
+          <svg class="ic"><use href="#ic-history"></use></svg>
+        </button>
+        <div id="versionsDropdown" class="dropdown-menu">
+          <button id="btnImportJson" class="dropdown-item" type="button"><span>导入本地 JSON 文件...</span><span class="mono">JSON</span></button>
+          <div class="dropdown-sep"></div>
+          <div id="liveVersionsList" style="display:flex; flex-direction:column; gap:2px;">
+            <div class="hint" style="padding:4px 8px;">离线模式下请点击上方导入</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="dropdown-wrap">
+        <button id="btnExportMenu" class="btn icon-only tip-right" type="button" aria-label="更多操作与导出" data-tip="另存为 / 导出 SVG·PNG·HTML / 主题 / 快捷键 / 重置">
+          <svg class="ic"><use href="#ic-more"></use></svg>
+        </button>
+        <div id="exportDropdown" class="dropdown-menu" style="min-width:214px;">
+          <button id="btnSaveAs" class="dropdown-item" type="button"><span>另存为新版本快照...</span><span class="mono">Ctrl+Shift+S</span></button>
+          <div class="dropdown-sep"></div>
+          <button id="btnExportSvg" class="dropdown-item" type="button"><span>导出洁净矢量 SVG</span><span class="mono">.svg</span></button>
+          <button id="btnQuickPreviewPng" class="dropdown-item hidden" type="button"><span>一键 3x 预览 PNG（免弹窗）</span><span class="mono">PNG</span></button>
+          <button id="btnOpenPngModal" class="dropdown-item" type="button"><span>另存高倍 PNG 预览...</span><span class="mono">2x-4x</span></button>
+          <button id="btnExportOfflineHtml" class="dropdown-item hidden" type="button"><span>导出纯离线单文件 HTML</span><span class="mono">.html</span></button>
+          <div class="dropdown-sep"></div>
+          <button id="btnCopyJson" class="dropdown-item" type="button"><span>复制 Overrides JSON</span><span class="mono">复制</span></button>
+          <button id="btnDownloadJsonLegacy" class="dropdown-item" type="button"><span>普通下载 JSON</span><span class="mono">.json</span></button>
+          <div class="dropdown-sep"></div>
+          <button id="btnThemeToggle" class="dropdown-item" type="button"><span>切换为浅色主题</span><span class="mono">主题</span></button>
+          <button id="btnHelpModal" class="dropdown-item" type="button"><span>快捷键与操作指南</span><span class="mono">?</span></button>
+          <div class="dropdown-sep"></div>
+          <button id="btnResetAll" class="dropdown-item danger-item" type="button"><span>重置为基准初始态</span></button>
+        </div>
+      </div>
+
+      <button id="btnToggleRight" class="btn icon-only active tip-right" type="button" aria-label="右侧属性检查器" data-tip="展开/收起右侧属性、图层与质检栏">
+        <svg class="ic"><use href="#ic-panel-right"></use></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Draft auto-recovery banner -->
+  <div id="draftBanner" class="draft-banner">
+    <span id="draftBannerText">检测到本地暂存的未保存草稿。</span>
+    <button id="btnRestoreDraft" class="btn sm primary" type="button">恢复草稿</button>
+    <button id="btnDismissDraft" class="btn sm" type="button">忽略并清除</button>
+  </div>
+
+  <!-- External update hot-reload banner (Agent handoff) -->
+  <div id="externalUpdateBanner" class="draft-banner ext-banner">
+    <span id="extBannerText">检测到 Agent 已更新当前机制图文件。</span>
+    <button id="btnExtDiff" class="btn sm" type="button">查看差异</button>
+    <button id="btnExtSaveAndReload" class="btn sm hidden" type="button">先另存再刷新</button>
+    <button id="btnExtReload" class="btn sm primary" type="button">一键热刷新</button>
+    <button id="btnExtDismiss" class="btn sm" type="button">稍后</button>
+  </div>
+
+  <!-- 3-Column Workspace -->
+  <div class="workspace">
+    <!-- Left Drawer: Cell Master Library + Primitives -->
+    <aside id="leftDrawer" class="left-drawer collapsed">
+      <div class="tab-bar">
+        <button class="tab-btn active" data-left-tab="cells" type="button">细胞母版 <span id="cellLibCount" class="tab-badge">0</span></button>
+        <button class="tab-btn" data-left-tab="tools" type="button">图元与视图</button>
+      </div>
+
+      <!-- Tab 1: Master Cell Library -->
+      <div id="leftTabCells" class="tab-pane active">
+        <input id="inpCellSearch" class="search-input" type="text" placeholder="搜索细胞名或文件名 (mac / t_cell)...">
+        <div id="cellCatChips" class="cat-chips"></div>
+        <div class="row" style="margin:0;">
+          <label>放置图层</label>
+          <select id="selInsertLayer"></select>
+        </div>
+        <div class="hint" style="font-size:10.5px;">拖入画布或点击放置；悬停可收藏常用细胞。</div>
+        <div id="cellLibraryGrid" class="cell-grid"></div>
+      </div>
+
+      <!-- Tab 2: Primitives & View Toggles -->
+      <div id="leftTabTools" class="tab-pane">
+        <div class="panel-box">
+          <h4>新增矢量图元</h4>
+          <div style="display:flex; flex-direction:column; gap:5px;">
+            <button id="btnAddArrow" class="btn full" type="button">+ 新增机制箭头（弧/直）</button>
+            <button id="btnAddText" class="btn full" type="button">+ 新增文字标签</button>
+            <button id="btnAddBaseCap" class="btn full hidden" type="button" style="color:#BE123C; border-color:#FDA4AF; background:#FFF1F2;">+ 新增底层分支血管</button>
+            <button id="btnAddInvadeCap" class="btn full hidden" type="button" style="color:#BE123C; border-color:#FDA4AF; background:#FFF1F2;">+ 新增肿瘤侵入血管</button>
+          </div>
+        </div>
+
+        <div class="panel-box">
+          <h4>画布辅助叠加</h4>
+          <div class="btn-grid-2">
+            <button id="btnGrid" class="btn" type="button">网格 50pt (G)</button>
+            <button id="btnSnap" class="btn active" type="button">智能吸附 (S)</button>
+            <button id="btnHandles" class="btn" type="button">血管手柄</button>
+            <button id="btnArrowHandles" class="btn" type="button">箭头手柄</button>
+            <button id="btnToggleAnnots" class="btn active-orange" type="button">批注 (0)</button>
+            <button id="btnToggleQaOverlay" class="btn" type="button">质检高亮</button>
+          </div>
+          <div class="row" style="margin-top:8px;">
+            <label>网格吸附步长</label>
+            <select id="selGridSnap">
+              <option value="0">仅对象智能参考线</option>
+              <option value="1">1 pt 网格吸附</option>
+              <option value="5">5 pt 网格吸附</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="specialGroupBox" class="panel-box hidden">
+          <h4>特殊群组快捷操作</h4>
+          <button id="btnTumourNest" class="btn full" type="button">选中整个肿瘤巢（整体移/缩）</button>
+          <div id="bottomFunnelRow" class="row hidden" style="margin-top:7px;">
+            <label>显示底部跨面板漏斗</label>
+            <input id="inpShowBottomFunnel" type="checkbox">
+          </div>
+        </div>
+
+        <div class="panel-box">
+          <h4>手柄色标速览</h4>
+          <div class="hint">
+            • <b style="color:#0284C7;">天蓝</b>：主干/分支大血管贝塞尔节点<br>
+            • <b style="color:#BE123C;">玫瑰粉</b>：毛细血管分支（起/弯/末）<br>
+            • <b style="color:#047857;">翠绿</b>：箭头起/弯/箭尖（选中即显）<br>
+            • <b style="color:#B45309;">琥珀</b>：文字引线折点（按住 Alt 透视全部）
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Center Viewport -->
+    <main class="viewport-wrap">
+      <div id="comparePill" class="compare-pill">对比模式</div>
+      <div id="viewport" class="viewport">
+        <div id="stageTransform" class="stage-transform">
+          <div id="stageCard" class="stage-card">
+            <div id="svgHost">__SVG_INLINE__</div>
+            <div id="compareBaselineHost"></div>
+          </div>
+        </div>
+      </div>
+      <footer class="statusbar">
+        <span id="statusCoords">X: - , Y: - pt</span>
+        <span id="statusSel">未选中</span>
+        <span id="statusRuler" class="hidden" style="color:var(--accent); font-weight:600;"></span>
+        <div class="spacer"></div>
+        <span id="statusAltHint" class="hidden" style="color:var(--green-text); font-weight:600;">Alt 透视全部手柄</span>
+        <span id="statusDraft">草稿就绪</span>
+      </footer>
+    </main>
+
+    <!-- Right 3-Tab Inspector -->
+    <aside id="rightSidebar" class="right-sidebar">
+      <div class="tab-bar">
+        <button class="tab-btn active" data-right-tab="props" type="button">属性</button>
+        <button class="tab-btn" data-right-tab="layers" type="button">图层</button>
+        <button class="tab-btn" data-right-tab="qa" type="button">批注/质检 <span id="qaTabBadge" class="tab-badge">0</span></button>
+      </div>
+
+      <!-- Right Tab 1: Context-sensitive Properties -->
+      <div id="rightTabProps" class="tab-pane active">
+        <!-- Useful Empty Selection State -->
+        <div id="emptySelectBox" class="panel-box empty-inspector">
+          <h4>未选择对象</h4>
+          <div class="hint" style="margin-bottom:8px;">点击画布元素编辑属性，或使用下方快捷入口：</div>
+          <div class="btn-grid-2" style="margin-bottom:8px;">
+            <button id="btnQuickInsertCell" class="btn sm" type="button"><svg class="ic sm"><use href="#ic-cells"></use></svg><span>插入细胞</span></button>
+            <button id="btnQuickAddArrow" class="btn sm" type="button"><svg class="ic sm"><use href="#ic-arrow"></use></svg><span>新增箭头</span></button>
+            <button id="btnQuickAddText" class="btn sm" type="button"><svg class="ic sm"><use href="#ic-text"></use></svg><span>新增文字</span></button>
+            <button id="btnQuickRunQa" class="btn sm" type="button"><svg class="ic sm"><use href="#ic-check"></use></svg><span>科研质检</span></button>
+          </div>
+          <div class="quick-kbd-list">
+            <div><span class="mono">Ctrl+S</span><span>保存本地</span></div>
+            <div><span class="mono">N</span><span>插批注图钉</span></div>
+            <div><span class="mono">G</span><span>切换网格</span></div>
+            <div><span class="mono">Alt</span><span>临时透视手柄</span></div>
+          </div>
+        </div>
+
+        <!-- Multi-select Alignment & Bulk Ops -->
+        <div id="multiSelectBox" class="panel-box hidden">
+          <h4>已多选 <span id="multiCount" class="mono">0</span> 个对象</h4>
+          <div style="font-size:11px; color:var(--text-muted); margin-bottom:4px; font-weight:600;">对齐（Align）</div>
+          <div class="btn-grid-3" style="margin-bottom:6px;">
+            <button class="btn sm" data-align="left" type="button">左对齐</button>
+            <button class="btn sm" data-align="hcenter" type="button">水平居中</button>
+            <button class="btn sm" data-align="right" type="button">右对齐</button>
+            <button class="btn sm" data-align="top" type="button">顶对齐</button>
+            <button class="btn sm" data-align="vcenter" type="button">垂直居中</button>
+            <button class="btn sm" data-align="bottom" type="button">底对齐</button>
+          </div>
+          <div style="font-size:11px; color:var(--text-muted); margin-bottom:4px; font-weight:600;">等距分布（≥3个）</div>
+          <div class="btn-grid-2" style="margin-bottom:8px;">
+            <button class="btn sm" data-align="distH" type="button">水平等距分布</button>
+            <button class="btn sm" data-align="distV" type="button">垂直等距分布</button>
+          </div>
+          <div class="btn-grid-2" style="margin-bottom:6px;">
+            <button id="btnBulkFlip" class="btn sm" type="button">批量水平翻转</button>
+            <button id="btnBulkDup" class="btn sm" type="button">批量克隆</button>
+          </div>
+          <div class="row">
+            <label>批量移层</label>
+            <select id="selBulkLayer"></select>
+          </div>
+          <button id="btnBulkDel" class="btn danger full" type="button">批量删除选中 (Del)</button>
+        </div>
+
+        <!-- Single-select Box -->
+        <div id="singleSelectBox" class="panel-box hidden">
+          <h4>当前选中对象</h4>
+          <div class="row"><label>ID</label><span id="selId" class="mono" style="max-width:190px; overflow:hidden; text-overflow:ellipsis;">未选中</span></div>
+          <div class="row"><label>类型</label><span id="selKind" class="mono">-</span></div>
+
+          <div id="posControls">
+            <div class="row"><label>X (pt)</label><input id="inpX" type="number" step="0.5" disabled></div>
+            <div class="row"><label>Y (pt)</label><input id="inpY" type="number" step="0.5" disabled></div>
+          </div>
+
+          <!-- Cell Controls -->
+          <div id="cellControls" class="hidden">
+            <div class="row"><label>比例缩放</label><input id="inpScale" type="range" min="0.5" max="1.8" step="0.02" value="1.0"><span id="valScale" class="mono">1.00x</span></div>
+            <div id="rotRow" class="row"><label>旋转 (Δ°)</label><input id="inpRot" type="range" min="-180" max="180" step="2" value="0"><span id="valRot" class="mono">0°</span></div>
+            <div id="cellActionRow" class="btn-grid-2" style="margin-top:4px;">
+              <button id="btnFlipCell" class="btn sm" type="button">水平翻转 (X)</button>
+              <button id="btnDupObj" class="btn sm" type="button">克隆 (Ctrl+D)</button>
+            </div>
+            <div id="tumourActionRow" class="btn-grid-2 hidden" style="margin-top:5px;">
+              <button id="btnSelectNestFromCell" class="btn sm" type="button">选整个肿瘤巢</button>
+              <button id="btnSnapTumourCell" class="btn sm" type="button">归位此细胞</button>
+            </div>
+            <div id="nestActionRow" class="btn-grid-2 hidden" style="margin-top:5px;">
+              <button id="btnBackSingleTumour" class="btn sm" type="button">切回单颗编辑</button>
+              <button id="btnSnapAllTumour" class="btn sm" type="button">归位全部肿瘤</button>
+            </div>
+            <button id="btnDelCell" class="btn danger full" type="button" style="margin-top:6px;">删除此对象 (Del)</button>
+          </div>
+
+          <!-- Text Controls -->
+          <div id="textControls" class="hidden">
+            <div style="font-size:11px; color:var(--text-muted); margin:4px 0; font-weight:600;">文字内容（画布双击快速编辑）</div>
+            <div class="row"><textarea id="inpTextContent" rows="3" placeholder="输入文字，回车换行"></textarea></div>
+            <div class="row"><label>字号 (pt)</label><input id="inpTextSize" type="range" min="4.0" max="14.0" step="0.1" value="5.8"><span id="valTextSize" class="mono">5.8</span></div>
+            <div class="row">
+              <label>对齐</label>
+              <select id="selTextAnchor">
+                <option value="start">左对齐 (start)</option>
+                <option value="middle">居中 (middle)</option>
+                <option value="end">右对齐 (end)</option>
+              </select>
+            </div>
+            <div class="row">
+              <label>样式</label>
+              <div style="display:flex; gap:10px;">
+                <label style="display:inline-flex; align-items:center; gap:3px;"><input id="inpTextBold" type="checkbox"> 加粗</label>
+                <label style="display:inline-flex; align-items:center; gap:3px;"><input id="inpTextItalic" type="checkbox"> 斜体</label>
+              </div>
+            </div>
+            <div class="row">
+              <label>颜色</label>
+              <div style="display:flex; align-items:center; gap:4px;">
+                <input id="inpTextColor" type="color" value="#3B4754" style="width:32px; height:22px; padding:0; border:1px solid var(--border-strong); border-radius:4px;">
+                <button type="button" class="swatch-btn" data-txt-color="#3B4754" data-tip="深石板灰 #3B4754" style="background:#3B4754;"></button>
+                <button type="button" class="swatch-btn" data-txt-color="#3E7561" data-tip="薄荷绿 #3E7561" style="background:#3E7561;"></button>
+                <button type="button" class="swatch-btn" data-txt-color="#65558A" data-tip="淡紫 #65558A" style="background:#65558A;"></button>
+                <button type="button" class="swatch-btn" data-txt-color="#B91C1C" data-tip="警示红 #B91C1C" style="background:#B91C1C;"></button>
+              </div>
+            </div>
+            <button id="btnDelText" class="btn danger full" type="button" style="margin-top:6px;">删除此文字</button>
+          </div>
+
+          <!-- Capillary Controls -->
+          <div id="capControls" class="hidden">
+            <div class="row"><label>起端粗细 w0</label><input id="inpCapW0" type="range" min="0.8" max="6.0" step="0.1" value="3.0"><span id="valCapW0" class="mono">3.0</span></div>
+            <div class="row"><label>末端粗细 w1</label><input id="inpCapW1" type="range" min="0.4" max="3.5" step="0.05" value="0.7"><span id="valCapW1" class="mono">0.70</span></div>
+            <div class="row"><label>置于肿瘤之上（侵入）</label><input id="inpCapInvade" type="checkbox"></div>
+            <button id="btnDelCap" class="btn danger full" type="button" style="margin-top:6px;">删除此分支血管</button>
+          </div>
+
+          <!-- Main Y-Vessel Controls -->
+          <div id="vesselControls" class="hidden">
+            <div class="row"><label>主干半宽 (pt)</label><input id="inpTrunkHw" type="range" min="10.0" max="20.0" step="0.2" value="15.2"><span id="valTrunkHw" class="mono">15.2</span></div>
+            <div class="row"><label>上支 HEV 半宽</label><input id="inpUpperHw" type="range" min="9.0" max="18.0" step="0.2" value="13.6"><span id="valUpperHw" class="mono">13.6</span></div>
+            <div class="row"><label>下支肿瘤血管半宽</label><input id="inpLowerHw" type="range" min="9.0" max="18.0" step="0.2" value="14.2"><span id="valLowerHw" class="mono">14.2</span></div>
+            <div class="row"><label>HEV 内皮厚度</label><input id="inpHevThk" type="range" min="2.5" max="5.5" step="0.1" value="3.9"><span id="valHevThk" class="mono">3.9</span></div>
+            <div id="lumenClearanceLive" class="hint" style="margin-top:4px; background:var(--bg-panel); border:1px solid var(--border); border-radius:5px; padding:5px 7px;"></div>
+          </div>
+
+          <!-- Arrow Controls -->
+          <div id="arrowControls" class="hidden">
+            <div class="row"><label>形态</label><button id="btnToggleCurve" class="btn sm" type="button">直线 ↔ 弧线</button></div>
+            <div class="row"><label>虚线（待证/推测）</label><input id="inpArrDash" type="checkbox"></div>
+            <div class="row">
+              <label>证据级别</label>
+              <select id="selArrEvidence">
+                <option value="">未标注</option>
+                <option value="established">已证实（实线）</option>
+                <option value="proposed">推测/待证（虚线）</option>
+                <option value="correlative">相关性（虚线）</option>
+              </select>
+            </div>
+            <div class="row"><label>线宽 (pt)</label><input id="inpArrSw" type="range" min="0.5" max="2.2" step="0.05" value="0.95"><span id="valArrSw" class="mono">0.95</span></div>
+            <div class="row"><label>箭头大小</label><input id="inpArrHead" type="range" min="3.0" max="8.0" step="0.2" value="5.8"><span id="valArrHead" class="mono">5.8</span></div>
+            <div class="row">
+              <label>颜色</label>
+              <input id="inpArrColor" type="color" value="#52606D" style="width:36px; height:22px; padding:0; border:1px solid var(--border-strong); border-radius:4px;">
+            </div>
+            <button id="btnDelArrow" class="btn danger full" type="button" style="margin-top:6px;">删除此箭头</button>
+          </div>
+
+          <!-- Z-Order & Layer Controls -->
+          <div id="zOrderControls" class="hidden">
+            <div style="font-size:11px; color:var(--text-muted); margin:7px 0 4px 0; font-weight:600;">图层叠放顺序（[ / ]）</div>
+            <div class="btn-grid-4" style="margin-bottom:6px;">
+              <button id="btnZTop" class="btn sm" type="button">置顶</button>
+              <button id="btnZUp" class="btn sm" type="button">上移</button>
+              <button id="btnZDown" class="btn sm" type="button">下移</button>
+              <button id="btnZBottom" class="btn sm" type="button">置底</button>
+            </div>
+            <div class="row" id="layerSelectRow">
+              <label>所属图层</label>
+              <select id="selLayer"></select>
+            </div>
+          </div>
+
+          <button id="btnAnnotSelected" class="btn active-orange full hidden" type="button" style="margin-top:6px;">给此对象插批注图钉</button>
+        </div>
+
+        <!-- Dynamic Washes Opacity Box -->
+        <div id="washesBox" class="panel-box hidden">
+          <h4>区域底色透明度</h4>
+          <div id="washesSliders"></div>
+        </div>
+      </div>
+
+      <!-- Right Tab 2: Layers & Object Tree -->
+      <div id="rightTabLayers" class="tab-pane">
+        <input id="inpLayerSearch" class="search-input" type="text" placeholder="按对象 ID 筛选图层内元素...">
+        <div class="hint" style="font-size:10.5px;">控制图层显隐与锁定，点击子项可直接选中定位。</div>
+        <div id="layerTreeHost" style="display:flex; flex-direction:column; gap:6px;"></div>
+      </div>
+
+      <!-- Right Tab 3: Annotations & Scientific QA -->
+      <div id="rightTabQa" class="tab-pane">
+        <div class="panel-box">
+          <h4>
+            <span>实时科研质检</span>
+            <button id="btnRunQa" class="btn sm primary" type="button">立即体检</button>
+          </h4>
+          <div class="row" style="margin-bottom:6px;">
+            <label>投稿预设</label>
+            <select id="selQaPreset">
+              <option value="wide_panel">宽幅机制图 (600×320)</option>
+              <option value="nature_double_column">Nature 双栏 (510 pt)</option>
+              <option value="nature_single_column">Nature 单栏 (250 pt)</option>
+              <option value="strict_nature">严格投稿自查</option>
+            </select>
+          </div>
+          <div id="qaFilterBar" class="cat-chips" style="margin-bottom:6px;">
+            <button class="cat-chip active" data-qa-filter="all" type="button">全部</button>
+            <button class="cat-chip" data-qa-filter="err" type="button">高危</button>
+            <button class="cat-chip" data-qa-filter="warn" type="button">警告</button>
+            <button class="cat-chip" data-qa-filter="selected" type="button">当前对象</button>
+          </div>
+          <div class="qa-summary-grid">
+            <div class="qa-stat"><div id="qaErrCnt" class="num" style="color:#DC2626;">0</div><div class="lbl">高危错误</div></div>
+            <div class="qa-stat"><div id="qaWarnCnt" class="num" style="color:#D97706;">0</div><div class="lbl">警告提醒</div></div>
+            <div class="qa-stat"><div id="qaPassCnt" class="num" style="color:#059669;">0</div><div class="lbl">通过项</div></div>
+          </div>
+          <div id="qaList" class="qa-list">
+            <div class="hint">点击「立即体检」扫描字号底线、文字遮挡、血管净腔宽与越界对象。</div>
+          </div>
+        </div>
+
+        <div class="panel-box">
+          <h4>
+            <span>修改批注清单</span>
+            <button id="btnCopyAnnots" class="btn sm" type="button">复制摘要</button>
+          </h4>
+          <div id="annotEmptyHint" class="hint">切到顶部「批注」图标（N）后点击画布任意位置即可插钉留言。</div>
+          <div id="annotEditor" class="hidden" style="margin-top:4px; padding-top:6px; border-top:1px dashed var(--border-strong);">
+            <div class="row"><label>当前批注</label><span id="annotPinTitle" class="mono">#1</span></div>
+            <div class="row"><label>关联对象</label><input id="inpAnnotTarget" type="text" placeholder="元素 ID"></div>
+            <div class="row"><textarea id="inpAnnotNote" rows="2" placeholder="写明修改要求..."></textarea></div>
+            <div id="annotReplyBox" class="annot-reply-box hidden">
+              <div class="annot-reply-head">
+                <span id="annotReplyStatus" class="reply-badge">已完成</span>
+                <span id="annotReplyChanged" class="mono"></span>
+              </div>
+              <div id="annotReplyReason" class="hint" style="margin:4px 0 6px 0;"></div>
+              <button id="btnAckDelAnnot" class="btn sm success full" type="button">确认回执并删除此批注</button>
+            </div>
+            <button id="btnDelAnnot" class="btn danger full" type="button">删除此批注</button>
+          </div>
+          <div id="annotList" class="annot-list" style="margin-top:6px;"></div>
+        </div>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<!-- Hidden file input for JSON import -->
+<input id="fileImportJson" type="file" accept=".json,application/json" style="display:none;">
+
+<!-- Save As Snapshot Modal -->
+<div id="modalSaveAs" class="modal-backdrop">
+  <div class="modal-card">
+    <div class="modal-header">
+      <span>另存为新版本快照 JSON</span>
+      <button class="btn sm" data-close-modal="modalSaveAs" type="button">关闭</button>
+    </div>
+    <div class="modal-body">
+      <div class="hint">当前常规保存（Ctrl+S）会直接覆盖固定文件；只有执行「另存为」时才会在同目录新建快照文件。</div>
+      <div class="row">
+        <label>新文件名</label>
+        <input id="inpSaveAsName" type="text" placeholder="layout_overrides_r4.json">
+      </div>
+      <div class="row">
+        <label>设为新的固定保存目标</label>
+        <input id="inpSaveAsSwitch" type="checkbox">
+      </div>
+    </div>
+    <div class="modal-footer">
+      <button class="btn" data-close-modal="modalSaveAs" type="button">取消</button>
+      <button id="btnConfirmSaveAs" class="btn primary" type="button">确认另存为</button>
+    </div>
+  </div>
+</div>
+
+<!-- High-DPI PNG Export Modal -->
+<div id="modalPng" class="modal-backdrop">
+  <div class="modal-card">
+    <div class="modal-header">
+      <span>导出高倍 PNG 预览图</span>
+      <button class="btn sm" data-close-modal="modalPng" type="button">关闭</button>
+    </div>
+    <div class="modal-body">
+      <div class="row">
+        <label>分辨率倍率</label>
+        <select id="selPngScale">
+          <option value="2">2x（组会/预览轻量）</option>
+          <option value="3" selected>3x（标准投稿验收清晰度）</option>
+          <option value="4">4x（超高清大图）</option>
+        </select>
+      </div>
+      <div class="row">
+        <label>背景填充</label>
+        <select id="selPngBg">
+          <option value="#FFFFFF" selected>纯白背景 (#FFFFFF)</option>
+          <option value="transparent">透明背景（适合贴 PPT）</option>
+        </select>
+      </div>
+      <div id="pngSizePreview" class="hint">输出尺寸将按当前画布比例计算，自动去除网格、手柄与批注图钉。</div>
+    </div>
+    <div class="modal-footer">
+      <button class="btn" data-close-modal="modalPng" type="button">取消</button>
+      <button id="btnConfirmExportPng" class="btn primary" type="button">生成并下载 PNG</button>
+    </div>
+  </div>
+</div>
+
+<!-- Keyboard Shortcuts & Guide Modal -->
+<div id="modalHelp" class="modal-backdrop">
+  <div class="modal-card">
+    <div class="modal-header">
+      <span>快捷键与操作指南</span>
+      <button class="btn sm" data-close-modal="modalHelp" type="button">关闭</button>
+    </div>
+    <div class="modal-body">
+      <div class="kbd-grid">
+        <span class="mono">框选 / Shift+点</span><span>多选多个细胞/文字，批量移动、对齐、等距分布、删改</span>
+        <span class="mono">滚轮 / Space+拖</span><span>以光标为中心缩放 / 抓手平移画布（中键也可平移）</span>
+        <span class="mono">0 / F</span><span>一键缩放适配当前窗口</span>
+        <span class="mono">V / H / M / N</span><span>切换选择 / 平移 / 标尺测距 / 批注图钉工具</span>
+        <span class="mono">Alt (按住)</span><span>临时透视画布全部箭头与血管控制手柄</span>
+        <span class="mono">\ (反斜杠)</span><span>循环切换「当前态 / 原版基准 / 半透明残影对比」</span>
+        <span class="mono">方向键 / Shift+</span><span>0.5 pt / 5 pt 精准微移（支持多选）</span>
+        <span class="mono">Ctrl+S / Shift+S</span><span>保存本地固定文件 / 另存为新版本快照</span>
+        <span class="mono">Ctrl+Shift+H</span><span>保存并交接给 Agent（写出 handoff 并复制读取指令）</span>
+        <span class="mono">Ctrl+Z / Ctrl+Y</span><span>撤销 / 重做</span>
+        <span class="mono">Ctrl+C / V / D</span><span>复制 / 粘贴 / 原位克隆</span>
+        <span class="mono">[ / ] (+Shift)</span><span>图层内下移 / 上移（加 Shift 置底 / 置顶）</span>
+        <span class="mono">X / R / Shift+R</span><span>水平翻转 / 旋转 ±15°</span>
+        <span class="mono">G / S</span><span>开关 50 pt 坐标网 / 开关智能对齐参考线</span>
+      </div>
+    </div>
+    <div class="modal-footer">
+      <button class="btn primary" data-close-modal="modalHelp" type="button">知道了</button>
+    </div>
+  </div>
+</div>
+
+<div id="toast" class="status-toast"></div>
+
+<script id="workbenchBootstrap" type="application/json">__BOOTSTRAP_JSON__</script>
+<script>
+__INLINE_JS__
+</script>
+</body>
+</html>

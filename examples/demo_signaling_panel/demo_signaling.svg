@@ -1,0 +1,123 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="520pt" height="290pt" viewBox="0 0 520 290">
+  <g id="layer_01_bg_stroma">
+    <rect id="canvas_bg_rect" x="0" y="0" width="520" height="290" fill="#FFFFFF" />
+    <rect id="bg_stroma_card" x="16" y="42" width="488" height="230" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.85" />
+  </g>
+  <g id="layer_02_vessel_hev" />
+  <g id="layer_03_anatomy_icons" />
+  <g id="layer_04_tls_tumour_bg">
+    <rect id="zone_niche_wash" x="34" y="56" width="136" height="172" rx="10" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="0.9" stroke-dasharray="4,3" />
+    <rect id="zone_effector_wash" x="204" y="56" width="136" height="172" rx="10" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="0.9" stroke-dasharray="4,3" />
+    <rect id="zone_target_wash" x="354" y="56" width="136" height="172" rx="10" fill="#FFF7ED" stroke="#FED7AA" stroke-width="0.9" stroke-dasharray="4,3" />
+  </g>
+  <g id="layer_05_cells">
+    <g id="sentinel_01" data-wb-kind="cell" data-stem="demo_sentinel_cell" data-cell="demo_sentinel_cell" data-scale="0.39445" data-body-w="30.00" data-target-w="30.00" data-stroke-pt="0.95" transform="translate(115.00,152.00) rotate(0.00) scale(0.39445,0.39445) translate(-50.71,-50.39)">
+      <g id="sentinel_01__cell_body">
+        <path d="M 50 12 C 62 12 69 22 78 24 C 88 26 92 38 86 49 C 82 57 88 68 80 77 C 71 86 58 82 49 87 C 38 92 24 86 20 75 C 16 65 10 56 14 44 C 17 34 26 30 31 21 C 36 13 42 12 50 12 Z" fill="#A7F3D0" stroke="#0F766E" stroke-width="2.408" stroke-linejoin="round" stroke-linecap="round" />
+        <path d="M 43 34 C 54 31 64 38 64 49 C 64 60 55 67 45 65 C 37 64 38 56 41 51 C 43 47 36 37 43 34 Z" fill="#34D399" stroke="#0F766E" stroke-width="2.408" stroke-linejoin="round" stroke-linecap="round" />
+        <circle cx="30" cy="54" r="3.4" fill="#ECFDF5" stroke="#0F766E" stroke-width="2.408" stroke-linejoin="round" stroke-linecap="round" />
+        <circle cx="69" cy="64" r="2.8" fill="#ECFDF5" stroke="#0F766E" stroke-width="2.408" stroke-linejoin="round" stroke-linecap="round" />
+        <circle cx="67" cy="34" r="2.5" fill="#ECFDF5" stroke="#0F766E" stroke-width="2.408" stroke-linejoin="round" stroke-linecap="round" />
+      </g>
+    </g>
+    <g id="sentinel_02" data-wb-kind="cell" data-stem="demo_sentinel_cell" data-cell="demo_sentinel_cell" data-scale="0.36816" data-body-w="28.00" data-target-w="28.00" data-stroke-pt="0.95" transform="translate(148.00,205.00) rotate(-12.00) scale(-0.36816,0.36816) translate(-50.71,-50.39)">
+      <g id="sentinel_02__cell_body">
+        <path d="M 50 12 C 62 12 69 22 78 24 C 88 26 92 38 86 49 C 82 57 88 68 80 77 C 71 86 58 82 49 87 C 38 92 24 86 20 75 C 16 65 10 56 14 44 C 17 34 26 30 31 21 C 36 13 42 12 50 12 Z" fill="#A7F3D0" stroke="#0F766E" stroke-width="2.580" stroke-linejoin="round" stroke-linecap="round" />
+        <path d="M 43 34 C 54 31 64 38 64 49 C 64 60 55 67 45 65 C 37 64 38 56 41 51 C 43 47 36 37 43 34 Z" fill="#34D399" stroke="#0F766E" stroke-width="2.580" stroke-linejoin="round" stroke-linecap="round" />
+        <circle cx="30" cy="54" r="3.4" fill="#ECFDF5" stroke="#0F766E" stroke-width="2.580" stroke-linejoin="round" stroke-linecap="round" />
+        <circle cx="69" cy="64" r="2.8" fill="#ECFDF5" stroke="#0F766E" stroke-width="2.580" stroke-linejoin="round" stroke-linecap="round" />
+        <circle cx="67" cy="34" r="2.5" fill="#ECFDF5" stroke="#0F766E" stroke-width="2.580" stroke-linejoin="round" stroke-linecap="round" />
+      </g>
+    </g>
+    <g id="effector_01" data-wb-kind="cell" data-stem="demo_effector_cell" data-cell="demo_effector_cell" data-scale="0.19737" data-body-w="15.00" data-target-w="15.00" data-stroke-pt="0.95" transform="translate(265.00,135.00) rotate(0.00) scale(0.19737,0.19737) translate(-50.00,-50.00)">
+      <g id="effector_01__cell_body">
+        <circle cx="50" cy="50" r="38" fill="#C7D2FE" stroke="#4338CA" stroke-width="4.813" stroke-linejoin="round" stroke-linecap="round" />
+        <circle cx="48" cy="51" r="26" fill="#818CF8" stroke="#4338CA" stroke-width="4.813" stroke-linejoin="round" stroke-linecap="round" />
+        <circle cx="54" cy="46" r="6" fill="#A5B4FC" stroke="#4338CA" stroke-width="4.813" stroke-linejoin="round" stroke-linecap="round" />
+      </g>
+    </g>
+    <g id="effector_02" data-wb-kind="cell" data-stem="demo_effector_cell" data-cell="demo_effector_cell" data-scale="0.19737" data-body-w="15.00" data-target-w="15.00" data-stroke-pt="0.95" transform="translate(288.00,168.00) rotate(18.00) scale(0.19737,0.19737) translate(-50.00,-50.00)">
+      <g id="effector_02__cell_body">
+        <circle cx="50" cy="50" r="38" fill="#C7D2FE" stroke="#4338CA" stroke-width="4.813" stroke-linejoin="round" stroke-linecap="round" />
+        <circle cx="48" cy="51" r="26" fill="#818CF8" stroke="#4338CA" stroke-width="4.813" stroke-linejoin="round" stroke-linecap="round" />
+        <circle cx="54" cy="46" r="6" fill="#A5B4FC" stroke="#4338CA" stroke-width="4.813" stroke-linejoin="round" stroke-linecap="round" />
+      </g>
+    </g>
+    <g id="effector_03" data-wb-kind="cell" data-stem="demo_effector_cell" data-cell="demo_effector_cell" data-scale="0.19079" data-body-w="14.50" data-target-w="14.50" data-stroke-pt="0.95" transform="translate(258.00,195.00) rotate(-8.00) scale(0.19079,0.19079) translate(-50.00,-50.00)">
+      <g id="effector_03__cell_body">
+        <circle cx="50" cy="50" r="38" fill="#C7D2FE" stroke="#4338CA" stroke-width="4.979" stroke-linejoin="round" stroke-linecap="round" />
+        <circle cx="48" cy="51" r="26" fill="#818CF8" stroke="#4338CA" stroke-width="4.979" stroke-linejoin="round" stroke-linecap="round" />
+        <circle cx="54" cy="46" r="6" fill="#A5B4FC" stroke="#4338CA" stroke-width="4.979" stroke-linejoin="round" stroke-linecap="round" />
+      </g>
+    </g>
+    <g id="target_01" data-wb-kind="cell" data-stem="demo_target_cell" data-cell="demo_target_cell" data-scale="0.34892" data-body-w="26.00" data-target-w="26.00" data-stroke-pt="0.95" transform="translate(412.00,144.00) rotate(5.00) scale(0.34892,0.34892) translate(-50.37,-50.51)">
+      <g id="target_01__cell_body">
+        <path d="M 32 16 C 48 12 68 15 80 27 C 90 38 90 61 81 74 C 70 88 46 90 29 82 C 15 75 11 56 14 39 C 16 26 22 18 32 16 Z" fill="#FED7AA" stroke="#C2410C" stroke-width="2.723" stroke-linejoin="round" stroke-linecap="round" />
+        <ellipse cx="52" cy="51" rx="20" ry="16" fill="#FDBA74" stroke="#C2410C" stroke-width="2.723" stroke-linejoin="round" stroke-linecap="round" />
+        <circle cx="57" cy="48" r="5" fill="#FB923C" stroke="#C2410C" stroke-width="2.723" stroke-linejoin="round" stroke-linecap="round" />
+      </g>
+    </g>
+    <g id="target_02" data-wb-kind="cell" data-stem="demo_target_cell" data-cell="demo_target_cell" data-scale="0.34892" data-body-w="26.00" data-target-w="26.00" data-stroke-pt="0.95" transform="translate(442.00,176.00) rotate(-10.00) scale(-0.34892,0.34892) translate(-50.37,-50.51)">
+      <g id="target_02__cell_body">
+        <path d="M 32 16 C 48 12 68 15 80 27 C 90 38 90 61 81 74 C 70 88 46 90 29 82 C 15 75 11 56 14 39 C 16 26 22 18 32 16 Z" fill="#FED7AA" stroke="#C2410C" stroke-width="2.723" stroke-linejoin="round" stroke-linecap="round" />
+        <ellipse cx="52" cy="51" rx="20" ry="16" fill="#FDBA74" stroke="#C2410C" stroke-width="2.723" stroke-linejoin="round" stroke-linecap="round" />
+        <circle cx="57" cy="48" r="5" fill="#FB923C" stroke="#C2410C" stroke-width="2.723" stroke-linejoin="round" stroke-linecap="round" />
+      </g>
+    </g>
+    <g id="target_03" data-wb-kind="cell" data-stem="demo_target_cell" data-cell="demo_target_cell" data-scale="0.33550" data-body-w="25.00" data-target-w="25.00" data-stroke-pt="0.95" transform="translate(405.00,198.00) rotate(14.00) scale(0.33550,0.33550) translate(-50.37,-50.51)">
+      <g id="target_03__cell_body">
+        <path d="M 32 16 C 48 12 68 15 80 27 C 90 38 90 61 81 74 C 70 88 46 90 29 82 C 15 75 11 56 14 39 C 16 26 22 18 32 16 Z" fill="#FED7AA" stroke="#C2410C" stroke-width="2.832" stroke-linejoin="round" stroke-linecap="round" />
+        <ellipse cx="52" cy="51" rx="20" ry="16" fill="#FDBA74" stroke="#C2410C" stroke-width="2.832" stroke-linejoin="round" stroke-linecap="round" />
+        <circle cx="57" cy="48" r="5" fill="#FB923C" stroke="#C2410C" stroke-width="2.832" stroke-linejoin="round" stroke-linecap="round" />
+      </g>
+    </g>
+  </g>
+  <g id="layer_06_arrows">
+    <g id="arr_priming" data-wb-kind="arrow" data-evidence="established">
+      <path id="arr_priming_shaft" d="M 142.00,146.00 Q 194.00,128.00 239.36,135.26" fill="none" stroke="#0F766E" stroke-width="1.10" stroke-linecap="round" stroke-linejoin="round" />
+      <polygon id="arr_priming_head" points="244.00,136.00 237.89,137.45 239.66,135.30 238.65,132.71" fill="#0F766E" />
+    </g>
+    <g id="arr_cytotoxic" data-wb-kind="arrow" data-evidence="established">
+      <path id="arr_cytotoxic_shaft" d="M 306.00,152.00 Q 346.00,138.00 381.44,146.86" fill="none" stroke="#4338CA" stroke-width="1.10" stroke-linecap="round" stroke-linejoin="round" />
+      <polygon id="arr_cytotoxic_head" points="386.00,148.00 379.79,148.92 381.73,146.93 380.96,144.26" fill="#4338CA" />
+    </g>
+    <g id="arr_feedback" data-wb-kind="arrow" data-evidence="proposed">
+      <path id="arr_feedback_shaft" d="M 388.00,206.00 Q 278.00,236.00 178.58,213.06" fill="none" stroke="#C2410C" stroke-width="1.00" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3.5,2.5" />
+      <polygon id="arr_feedback_head" points="174.00,212.00 180.19,210.97 178.29,212.99 179.11,215.64" fill="#C2410C" />
+    </g>
+  </g>
+  <g id="layer_07_labels">
+    <text id="panel_title" data-wb-kind="label" x="18.00" y="24.00" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.50" fill="#2C3640" font-weight="bold" font-style="normal" text-anchor="start">
+      <tspan x="18.00">a  Paracrine immune signaling demo (BioFig Studio sample)</tspan>
+    </text>
+    <text id="zone_left" data-wb-kind="label" x="102.00" y="72.00" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="6.50" fill="#3B4754" font-weight="normal" font-style="normal" text-anchor="middle">
+      <tspan x="102.00">Antigen-sensing niche</tspan>
+    </text>
+    <text id="zone_mid" data-wb-kind="label" x="272.00" y="72.00" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="6.50" fill="#3B4754" font-weight="normal" font-style="normal" text-anchor="middle">
+      <tspan x="272.00">Effector activation</tspan>
+    </text>
+    <text id="zone_right" data-wb-kind="label" x="422.00" y="72.00" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="6.50" fill="#3B4754" font-weight="normal" font-style="normal" text-anchor="middle">
+      <tspan x="422.00">Target tissue compartment</tspan>
+    </text>
+    <text id="lbl_sentinel" data-wb-kind="label" x="115.00" y="118.00" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="6.50" fill="#3B4754" font-weight="normal" font-style="normal" text-anchor="middle">
+      <tspan x="115.00">Sentinel phagocyte</tspan>
+    </text>
+    <text id="lbl_effector" data-wb-kind="label" x="272.00" y="106.00" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="6.50" fill="#3B4754" font-weight="normal" font-style="normal" text-anchor="middle">
+      <tspan x="272.00">Effector lymphocyte</tspan>
+    </text>
+    <text id="lbl_target" data-wb-kind="label" x="422.00" y="110.00" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="6.50" fill="#3B4754" font-weight="normal" font-style="normal" text-anchor="middle">
+      <tspan x="422.00">Target cell cluster</tspan>
+    </text>
+    <text id="lbl_arr_priming" data-wb-kind="label" x="194.00" y="118.00" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="6.50" fill="#3B4754" font-weight="normal" font-style="normal" text-anchor="middle">
+      <tspan x="194.00">Cytokine priming</tspan>
+      <tspan x="194.00" dy="7.93">(established)</tspan>
+    </text>
+    <text id="lbl_arr_effector" data-wb-kind="label" x="346.00" y="126.00" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="6.50" fill="#3B4754" font-weight="normal" font-style="normal" text-anchor="middle">
+      <tspan x="346.00">Effector engagement</tspan>
+    </text>
+    <text id="lbl_arr_feedback" data-wb-kind="label" x="280.00" y="248.00" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="6.50" fill="#3B4754" font-weight="normal" font-style="normal" text-anchor="middle">
+      <tspan x="280.00">Stress-induced feedback (proposed)</tspan>
+    </text>
+  </g>
+</svg>

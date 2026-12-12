@@ -1,0 +1,10 @@
+{
+  "theme": "light",
+  "scan_roots": [
+    "./examples"
+  ],
+  "master_dir": "./examples/demo_cells",
+  "recent_svgs": [],
+  "drawer_open": false,
+  "show_vessel_handles": false
+}
