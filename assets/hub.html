@@ -17,20 +17,36 @@ __HUB_CSS__
   <symbol id="ic-theme" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="M4.93 4.93l1.41 1.41"/><path d="M17.66 17.66l1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="M6.34 17.66l-1.41 1.41"/><path d="M19.07 4.93l-1.41 1.41"/></symbol>
   <symbol id="ic-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
   <symbol id="ic-swap" viewBox="0 0 24 24"><path d="M16 3l4 4-4 4"/><path d="M20 7H4"/><path d="M8 21l-4-4 4-4"/><path d="M4 17h16"/></symbol>
+  <symbol id="ic-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
 </svg>
 <div class="studio-shell">
   <!-- Left Navigation Rail -->
   <aside class="nav-rail">
     <div class="brand-box">
       <div class="brand-logo" aria-hidden="true">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
-          <path d="M12 3C8.5 3 6.2 5.4 5.6 8.2C3.5 9.1 2.8 11.7 3.8 13.8C4.6 15.4 6.2 16.2 7.8 16.4C8.4 19 10.6 21 13.4 21C16.7 21 19.2 18.6 19.4 15.5C21 14.3 21.5 11.9 20.4 10C19.5 8.4 17.8 7.7 16.2 7.6C15.8 4.9 14.1 3 12 3Z" fill="rgba(255,255,255,0.28)" stroke="#FFFFFF" stroke-width="1.8"/>
-          <circle cx="12.2" cy="12.2" r="3.1" fill="#FFFFFF"/>
+        <svg viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="biofigTileBg" x1="128" y1="12" x2="128" y2="244" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#242429"/>
+              <stop offset="100%" stop-color="#141417"/>
+            </linearGradient>
+            <linearGradient id="biofigTileRim" x1="128" y1="12" x2="128" y2="244" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="rgba(255,255,255,0.22)"/>
+              <stop offset="100%" stop-color="rgba(255,255,255,0.06)"/>
+            </linearGradient>
+          </defs>
+          <rect x="12" y="12" width="232" height="232" rx="54" fill="url(#biofigTileBg)" stroke="url(#biofigTileRim)" stroke-width="2.5"/>
+          <path d="M 44 74 L 44 44 L 74 44" stroke="rgba(107,147,214,0.85)" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M 212 182 L 212 212 L 182 212" stroke="rgba(107,147,214,0.85)" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M 199.20 130.00 C 200.61 133.67, 200.93 138.10, 199.79 141.69 C 198.64 145.28, 195.55 148.88, 192.32 151.55 C 189.08 154.22, 184.22 156.06, 180.35 157.69 C 176.49 159.32, 172.21 159.98, 169.12 161.33 C 166.02 162.67, 163.70 163.74, 161.79 165.79 C 159.89 167.84, 159.07 170.59, 157.70 173.63 C 156.32 176.66, 155.40 180.79, 153.52 184.02 C 151.65 187.24, 149.30 190.94, 146.46 192.97 C 143.62 195.00, 139.89 196.27, 136.48 196.18 C 133.07 196.09, 129.19 194.35, 126.00 192.43 C 122.81 190.52, 119.94 187.09, 117.34 184.69 C 114.74 182.30, 112.84 179.51, 110.39 178.05 C 107.93 176.59, 105.76 176.01, 102.59 175.94 C 99.43 175.87, 95.65 177.13, 91.39 177.63 C 87.14 178.13, 81.72 179.30, 77.05 178.95 C 72.37 178.60, 66.96 177.68, 63.34 175.53 C 59.71 173.37, 56.59 169.80, 55.29 166.03 C 53.99 162.26, 54.38 157.22, 55.53 152.90 C 56.69 148.57, 59.79 143.92, 62.23 140.10 C 64.67 136.28, 68.14 133.04, 70.19 130.00 C 72.24 126.96, 73.89 124.66, 74.53 121.85 C 75.18 119.04, 74.52 116.37, 74.06 113.12 C 73.60 109.88, 72.07 106.06, 71.80 102.38 C 71.52 98.70, 71.27 94.36, 72.40 91.06 C 73.53 87.76, 75.77 84.52, 78.58 82.58 C 81.38 80.64, 85.53 79.73, 89.25 79.42 C 92.97 79.11, 97.34 80.21, 100.88 80.71 C 104.43 81.21, 107.67 82.48, 110.54 82.42 C 113.42 82.36, 115.56 81.84, 118.14 80.34 C 120.71 78.85, 122.97 76.00, 126.00 73.44 C 129.03 70.88, 132.53 67.16, 136.30 65.00 C 140.06 62.83, 144.67 60.69, 148.60 60.45 C 152.53 60.20, 156.82 61.31, 159.87 63.52 C 162.92 65.73, 165.35 69.83, 166.90 73.71 C 168.45 77.59, 168.72 82.72, 169.19 86.81 C 169.67 90.89, 169.14 94.99, 169.77 98.20 C 170.39 101.41, 171.10 103.75, 172.95 106.08 C 174.79 108.41, 177.78 109.92, 180.85 112.18 C 183.92 114.44, 188.28 116.68, 191.34 119.65 C 194.40 122.62, 197.79 126.33, 199.20 130.00 Z" fill="#FFFFFF"/>
+          <path d="M 111 102 C 94 102, 86 117, 89 134 C 92 154, 110 165, 128 160 C 143 156, 152 143, 148 132 C 145 124, 136 125, 130 128 C 122 132, 116 127, 117 119 C 118 109, 118 102, 111 102 Z" fill="#3B63A8"/>
+          <rect x="186" y="44" width="24" height="24" rx="5" fill="#6B93D6"/>
+          <rect x="194" y="52" width="8" height="8" rx="1.5" fill="#FFFFFF"/>
         </svg>
       </div>
       <div>
         <div class="brand-name">BioFig Studio</div>
-        <div class="brand-sub">v2.2 原生零端口工作台</div>
+        <div class="brand-sub">v2.2 · 科研机制图工作台</div>
       </div>
     </div>
 
@@ -74,11 +90,14 @@ __HUB_CSS__
     <section id="viewProjects" class="view-panel active">
       <header class="view-header">
         <div class="view-title-wrap">
-          <h1>科研机制图项目总台</h1>
-          <p>自动扫描已登记目录中的机制图与近期打开的 SVG；点击卡片直接进入原生无端口工作台（Ctrl+S 固定单文件覆盖）</p>
+          <h1>机制图项目</h1>
+          <p>点击任意画作进入交互工作台，支持 Ctrl+S 即时保存与双端同步</p>
         </div>
         <div class="header-actions">
-          <input id="inpProjSearch" class="search-box" type="text" placeholder="搜索项目名、面板或路径...">
+          <div class="search-wrap">
+            <svg class="ic search-ic" aria-hidden="true"><use href="#ic-search"></use></svg>
+            <input id="inpProjSearch" class="search-box" type="text" placeholder="搜索项目名、面板或路径...">
+          </div>
           <button id="btnOpenAnySvg" class="btn primary" type="button" data-tip="选择本地任意 SVG 文件进入交互微调与批注模式">
             <svg class="ic sm"><use href="#ic-plus"></use></svg>
             <span>打开任意 SVG（批注模式）</span>
@@ -102,7 +121,10 @@ __HUB_CSS__
           <p id="masterDirDesc">已载入统一风格（1.65 pt 均宽描边）标准矢量细胞母版</p>
         </div>
         <div class="header-actions">
-          <input id="inpCellSearch" class="search-box" type="text" placeholder="搜索中文名或英文 stem (如 mac / tumour)...">
+          <div class="search-wrap">
+            <svg class="ic search-ic" aria-hidden="true"><use href="#ic-search"></use></svg>
+            <input id="inpCellSearch" class="search-box" type="text" placeholder="搜索中文名或英文 stem (如 mac / tumour)...">
+          </div>
           <button id="btnChangeMasterDir" class="btn icon-only tip-right" type="button" aria-label="更换母版目录" data-tip="更换细胞母版 SVG 目录">
             <svg class="ic"><use href="#ic-swap"></use></svg>
           </button>

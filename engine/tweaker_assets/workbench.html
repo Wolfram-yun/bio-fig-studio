@@ -239,8 +239,8 @@ __INLINE_CSS__
           <div style="display:flex; flex-direction:column; gap:5px;">
             <button id="btnAddArrow" class="btn full" type="button">+ 新增机制箭头（弧/直）</button>
             <button id="btnAddText" class="btn full" type="button">+ 新增文字标签</button>
-            <button id="btnAddBaseCap" class="btn full hidden" type="button" style="color:#BE123C; border-color:#FDA4AF; background:#FFF1F2;">+ 新增底层分支血管</button>
-            <button id="btnAddInvadeCap" class="btn full hidden" type="button" style="color:#BE123C; border-color:#FDA4AF; background:#FFF1F2;">+ 新增肿瘤侵入血管</button>
+            <button id="btnAddBaseCap" class="btn rose-tint full hidden" type="button">+ 新增底层分支血管</button>
+            <button id="btnAddInvadeCap" class="btn rose-tint full hidden" type="button">+ 新增肿瘤侵入血管</button>
           </div>
         </div>
 
@@ -519,9 +519,9 @@ __INLINE_CSS__
             <button class="cat-chip" data-qa-filter="selected" type="button">当前对象</button>
           </div>
           <div class="qa-summary-grid">
-            <div class="qa-stat"><div id="qaErrCnt" class="num" style="color:#DC2626;">0</div><div class="lbl">高危错误</div></div>
-            <div class="qa-stat"><div id="qaWarnCnt" class="num" style="color:#D97706;">0</div><div class="lbl">警告提醒</div></div>
-            <div class="qa-stat"><div id="qaPassCnt" class="num" style="color:#059669;">0</div><div class="lbl">通过项</div></div>
+            <div class="qa-stat"><div id="qaErrCnt" class="num" style="color:var(--danger-text);">0</div><div class="lbl">高危错误</div></div>
+            <div class="qa-stat"><div id="qaWarnCnt" class="num" style="color:var(--orange-text);">0</div><div class="lbl">警告提醒</div></div>
+            <div class="qa-stat"><div id="qaPassCnt" class="num" style="color:var(--green-text);">0</div><div class="lbl">通过项</div></div>
           </div>
           <div id="qaList" class="qa-list">
             <div class="hint">点击「立即体检」扫描字号底线、文字遮挡、血管净腔宽与越界对象。</div>

@@ -30,7 +30,21 @@ from studio_core import (  # noqa: E402
 )
 
 MUTEX_NAME = "Local\\BioFigStudio_SingleInstance"
+APP_USER_MODEL_ID = "BioFigStudio.Desktop"
 ERROR_ALREADY_EXISTS = 183
+
+
+def set_windows_app_id(app_id: str = APP_USER_MODEL_ID) -> None:
+    """Register an explicit Windows AppUserModelID so the taskbar uses BioFig Studio's own icon."""
+    if sys.platform != "win32":
+        return
+    try:
+        shell32 = ctypes.WinDLL("shell32", use_last_error=True)
+        shell32.SetCurrentProcessExplicitAppUserModelID.argtypes = [wintypes.LPCWSTR]
+        shell32.SetCurrentProcessExplicitAppUserModelID.restype = ctypes.c_long
+        shell32.SetCurrentProcessExplicitAppUserModelID(app_id)
+    except Exception:
+        pass
 
 
 def acquire_single_instance_mutex(name: str = MUTEX_NAME) -> tuple[int | None, bool]:
@@ -96,6 +110,7 @@ def run_studio(argv: list[str] | None = None) -> int:
         return 0
 
     try:
+        set_windows_app_id()
         import webview
 
         window_ref: dict[str, object] = {"win": None}
@@ -107,7 +122,9 @@ def run_studio(argv: list[str] | None = None) -> int:
         else:
             start_html = api._render_hub_to_runtime(tab=args.tab)
 
-        bg_color = "#0B1120" if api._cfg.get("theme", "dark") == "dark" else "#F1F5F9"
+        bg_color = "#111113" if api._cfg.get("theme", "dark") == "dark" else "#F7F7F8"
+        icon_file = APP_DIR / "assets" / "biofig.ico"
+        icon_arg = str(icon_file) if icon_file.is_file() else None
         win = webview.create_window(
             "BioFig Studio — 机制图排版工作台",
             url=start_html.as_uri(),
@@ -124,6 +141,7 @@ def run_studio(argv: list[str] | None = None) -> int:
             webview.start(
                 gui="edgechromium",
                 debug=args.debug,
+                icon=icon_arg,
                 localization={"global.quitConfirmation": "当前图有未保存的修改，确定关闭 BioFig Studio 吗？"},
             )
         finally:
